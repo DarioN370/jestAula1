@@ -4,7 +4,7 @@
 > **Instituição:** UNIFEOB - ADS
 
 ## 📝 Descrição
-Este projeto faz parte das aulas práticas de Teste e Qualidade de Software. O objetivo inicial é implementar uma lógica simples de carrinho de compras e garantir a sua integridade através de testes automatizados unitários[cite: 109].
+Este projeto faz parte das aulas práticas de Teste e Qualidade de Software. O objetivo inicial é implementar uma lógica simples de carrinho de compras e garantir a sua integridade através de testes automatizados unitários.
 
 ## 🛠️ Tecnologias e Ferramentas
 * **Ambiente:** Node.js

@@ -1,4 +1,4 @@
-# 🛒 Projeto Integrado: Teste e Qualidade de Software
+# 🛒 Primeira aula de JEST
 > **Status do Projeto:** 🛠️ Em Desenvolvimento (Aula Prática)  
 > **Módulo:** Engenharia de Software e Teste e qualidade de software
 > **Instituição:** UNIFEOB - ADS
